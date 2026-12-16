@@ -9,5 +9,6 @@ A collection of my completed courses and certifications in web development.
 | Advanced React | Coursera | [View PDF](Advanced%20React.pdf) |
 | HTML, CSS, and JavaScript | Coursera | [View PDF](Coursera%20HTML%2C%20CSS%2C%20Javascript.pdf) |
 | Learn Firebase | Coursera | [View PDF](Coursera%20Learn%20Firebase.pdf) |
+| Linux Fundamentals | LearnQuest via Coursera | [View PDF](Linux%20Fundamentals.pdf) |
   
 
